@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Mostafa Rafik</h1>
 <h3 align="center">A passionate frontend developer</h3>
-<h6 align="center">This is my new Github Account</h6>
+
 
 
 
@@ -17,7 +17,7 @@
 - 📫 How to reach me **mostafa96rafik@gmail.com**
 
  # 🙋 About me:
-- I started learning programming through problem solving, it took a while for me to finish that process, within 10 months i have   solved 150+  questions on diffrent topics, with diffrent levels (Easy-Intermidiate-Hard) questions using c++.
+- I started learning programming through problem solving, within 10 months i have solved 150+ questions on diffrent topics, with diffrent levels (Easy-Intermidiate-Hard) questions using c++.
 - 📅 By Demceber 15th, i will start learning my backEnd journy with ROUTE MISIR ACADEMY, It will lasts 6 month's. By Midth June, it is expected to be a MERN Stack Developer.
 
 <h3 align="left">Languages and Tools:</h3>
