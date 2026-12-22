@@ -14,6 +14,8 @@
 
 - 👨‍💻 All of my projects are available at [https://github.com/MostafaRafik96?tab=repositories](https://github.com/MostafaRafik96?tab=repositories)
 
+- ⌚ I'm now focusing on learning backEnd using node.js and improving my problem solving skills
+
 - 📫 How to reach me **mostafa96rafik@gmail.com**
 
  # 🙋 About me:
